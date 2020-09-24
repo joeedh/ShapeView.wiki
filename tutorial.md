@@ -1,8 +1,17 @@
 # Tutorial
 
-Select your mesh:
+Install shapeview.zip:
 
-![Select your mesh](./tutorial/a.png)
+![Install shapeview.zip](./tutorial/a.png)
+
+Enable addon:
+
+![Enable addon](./tutorial/a_2.png)
+
+
+Select mesh:
+![Select mesh](./tutorial/b.png)
+
 
 
 
